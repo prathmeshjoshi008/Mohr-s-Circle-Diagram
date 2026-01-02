@@ -27,19 +27,18 @@ These values define the 2D stress state.
 
 ## ⚙️ Mathematical Formulation
 
-- **Center of the circle (C):**
+**Center of Mohr’s Circle (C):**
 
-\[
-C = \frac{\sigma_x + \sigma_y}{2}
-\]
+C = (Sigma_x + Sigma_y) / 2
 
-- **Radius of the circle (R):**
+**Radius of Mohr’s Circle (R):**
 
-\[
-R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2}
-\]
+R = √ [ ((Sigma_x − Sigma_y) / 2)² + (Tau_xy)² ]
 
-📍 The center of Mohr’s Circle always lies on the **σ-axis (x-axis)** at \((C, 0)\).
+📍 The center of Mohr’s Circle always lies on the **σ-axis (x-axis)** at:
+
+(C, 0)
+
 
 
 
